@@ -1,5 +1,5 @@
 {
- "actualizado": "30/11/2026 21:39",
+ "actualizado": "01/12/2026 08:03",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -87,28 +87,28 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 94.3667984008789,
+   "valor": 94.37000274658203,
    "fecha": "2026-11-30",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "VIXEQ (vol. de acciones individuales)",
-   "valor": 47.89,
-   "fecha": "2026-11-27",
-   "estado": "estres",
+   "valor": 44.96,
+   "fecha": "2026-11-30",
+   "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 7.0757766197568905,
+   "valor": 7.075766833421948,
    "fecha": "2026-11-30",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -13.71651393725013,
+   "valor": -13.716518682763779,
    "fecha": "2026-11-30",
    "estado": "atencion",
    "error": null
