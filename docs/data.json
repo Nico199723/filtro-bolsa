@@ -1,17 +1,17 @@
 {
- "actualizado": "02/12/2026 06:46",
+ "actualizado": "02/12/2026 14:42",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
-   "valor": 13.000000000000034,
-   "fecha": "2026-11-30",
+   "valor": 11.999999999999966,
+   "fecha": "2026-12-01",
    "estado": "estres",
    "error": null
   },
   {
    "nombre": "EFFR - IORB",
    "valor": -0.9999999999999787,
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "estado": "atencion",
    "error": null
   },
@@ -59,36 +59,36 @@
   },
   {
    "nombre": "Spread High Yield (OAS)",
-   "valor": 3.6,
-   "fecha": "2026-11-30",
+   "valor": 3.51,
+   "fecha": "2026-12-01",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread Investment Grade (OAS)",
-   "valor": 0.96,
-   "fecha": "2026-11-30",
+   "valor": 0.95,
+   "fecha": "2026-12-01",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread CCC y menores (OAS)",
-   "valor": 13.71,
-   "fecha": "2026-11-30",
+   "valor": 13.53,
+   "fecha": "2026-12-01",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "VIX",
-   "valor": 21.96,
-   "fecha": "2026-11-30",
-   "estado": "atencion",
+   "valor": 19.26,
+   "fecha": "2026-12-01",
+   "estado": "normal",
    "error": null
   },
   {
    "nombre": "MOVE",
-   "valor": 90.55000305175781,
-   "fecha": "2026-12-01",
+   "valor": 91.33789825439453,
+   "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
@@ -101,15 +101,15 @@
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 6.938396681527559,
-   "fecha": "2026-12-01",
+   "valor": 7.874809170223651,
+   "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -14.480389036920327,
-   "fecha": "2026-12-01",
+   "valor": -13.715203347309401,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   }
