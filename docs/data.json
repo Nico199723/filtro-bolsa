@@ -1,5 +1,5 @@
 {
- "actualizado": "03/12/2026 11:08",
+ "actualizado": "03/12/2026 18:40",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -17,30 +17,30 @@
   },
   {
    "nombre": "Reservas bancarias",
-   "valor": 2.963667,
-   "fecha": "2026-11-25",
+   "valor": 2.9054219999999997,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "TGA (cuenta del Tesoro)",
-   "valor": 942.107,
-   "fecha": "2026-12-01",
+   "valor": 944.665,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "ON RRP (reverse repo)",
-   "valor": 0.876,
-   "fecha": "2026-12-02",
+   "valor": 0.94,
+   "fecha": "2026-12-03",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Uso del Standing Repo Facility",
-   "valor": 2.501,
-   "fecha": "2026-12-02",
-   "estado": "atencion",
+   "valor": 0.003,
+   "fecha": "2026-12-03",
+   "estado": "normal",
    "error": null
   },
   {
@@ -59,36 +59,36 @@
   },
   {
    "nombre": "Spread High Yield (OAS)",
-   "valor": 3.51,
-   "fecha": "2026-12-01",
+   "valor": 3.48,
+   "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread Investment Grade (OAS)",
-   "valor": 0.95,
-   "fecha": "2026-12-01",
+   "valor": 0.94,
+   "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread CCC y menores (OAS)",
-   "valor": 13.53,
-   "fecha": "2026-12-01",
+   "valor": 13.46,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "VIX",
-   "valor": 19.26,
-   "fecha": "2026-12-01",
+   "valor": 18.38,
+   "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "MOVE",
-   "valor": 89.43000030517578,
-   "fecha": "2026-12-02",
+   "valor": 92.72470092773438,
+   "fecha": "2026-12-03",
    "estado": "normal",
    "error": null
   },
@@ -101,15 +101,15 @@
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 7.83082977379177,
-   "fecha": "2026-12-02",
+   "valor": 7.442394124124552,
+   "fecha": "2026-12-03",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -13.719178132248144,
-   "fecha": "2026-12-02",
+   "valor": -14.520553401139868,
+   "fecha": "2026-12-03",
    "estado": "atencion",
    "error": null
   }
