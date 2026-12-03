@@ -1,17 +1,17 @@
 {
- "actualizado": "02/12/2026 14:42",
+ "actualizado": "03/12/2026 11:08",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
-   "valor": 11.999999999999966,
-   "fecha": "2026-12-01",
-   "estado": "estres",
+   "valor": 9.00000000000003,
+   "fecha": "2026-12-02",
+   "estado": "atencion",
    "error": null
   },
   {
    "nombre": "EFFR - IORB",
    "valor": -0.9999999999999787,
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
@@ -24,36 +24,36 @@
   },
   {
    "nombre": "TGA (cuenta del Tesoro)",
-   "valor": 1031.763,
-   "fecha": "2026-11-30",
+   "valor": 942.107,
+   "fecha": "2026-12-01",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "ON RRP (reverse repo)",
-   "valor": 0.57,
-   "fecha": "2026-12-01",
+   "valor": 0.876,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Uso del Standing Repo Facility",
-   "valor": 22.354,
-   "fecha": "2026-12-01",
+   "valor": 2.501,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Spread 10Y - 2Y",
-   "valor": 19.0,
-   "fecha": "2026-11-30",
+   "valor": 21.0,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Spread 10Y - 3M",
-   "valor": 61.0,
-   "fecha": "2026-11-30",
+   "valor": 74.0,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
@@ -87,28 +87,28 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 91.33789825439453,
+   "valor": 89.43000030517578,
    "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "VIXEQ (vol. de acciones individuales)",
-   "valor": 42.5,
-   "fecha": "2026-12-01",
+   "valor": 42.11,
+   "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 7.874809170223651,
+   "valor": 7.83082977379177,
    "fecha": "2026-12-02",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -13.715203347309401,
+   "valor": -13.719178132248144,
    "fecha": "2026-12-02",
    "estado": "atencion",
    "error": null
