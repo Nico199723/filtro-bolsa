@@ -1,10 +1,10 @@
 {
- "actualizado": "03/12/2026 18:40",
+ "actualizado": "04/12/2026 08:09",
  "semaforo": "bad",
  "motivo": [
   "SPY, QQQ por debajo de su SMA 50"
  ],
- "vix": 18.459999084472656,
+ "vix": 20.549999237060547,
  "errores": [],
  "tickers": {
   "SPY": [

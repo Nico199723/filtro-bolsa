@@ -1,5 +1,5 @@
 {
- "actualizado": "03/12/2026 18:40",
+ "actualizado": "04/12/2026 08:09",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -45,15 +45,15 @@
   },
   {
    "nombre": "Spread 10Y - 2Y",
-   "valor": 21.0,
-   "fecha": "2026-12-02",
+   "valor": 22.0,
+   "fecha": "2026-12-03",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Spread 10Y - 3M",
    "valor": 74.0,
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
    "estado": "atencion",
    "error": null
   },
@@ -87,15 +87,15 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 92.72470092773438,
+   "valor": 92.72000122070312,
    "fecha": "2026-12-03",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "VIXEQ (vol. de acciones individuales)",
-   "valor": 42.11,
-   "fecha": "2026-12-02",
+   "valor": 43.14,
+   "fecha": "2026-12-03",
    "estado": "atencion",
    "error": null
   },
@@ -108,7 +108,7 @@
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -14.520553401139868,
+   "valor": -14.520548723788496,
    "fecha": "2026-12-03",
    "estado": "atencion",
    "error": null
