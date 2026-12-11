@@ -1,115 +1,115 @@
 {
- "actualizado": "10/12/2026 07:36",
+ "actualizado": "11/12/2026 01:59",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
    "valor": 1.000000000000023,
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "EFFR - IORB",
    "valor": -0.9999999999999787,
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Reservas bancarias",
-   "valor": 2.9054219999999997,
-   "fecha": "2026-12-02",
+   "valor": 2.992295,
+   "fecha": "2026-12-09",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "TGA (cuenta del Tesoro)",
-   "valor": 860.601,
-   "fecha": "2026-12-08",
+   "valor": 823.025,
+   "fecha": "2026-12-09",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "ON RRP (reverse repo)",
-   "valor": 0.281,
-   "fecha": "2026-12-09",
+   "valor": 2.645,
+   "fecha": "2026-12-10",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Uso del Standing Repo Facility",
-   "valor": 0.005,
-   "fecha": "2026-12-09",
+   "valor": 0.002,
+   "fecha": "2026-12-10",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread 10Y - 2Y",
-   "valor": 14.000000000000002,
-   "fecha": "2026-12-09",
+   "valor": 15.0,
+   "fecha": "2026-12-10",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Spread 10Y - 3M",
-   "valor": 54.0,
-   "fecha": "2026-12-09",
+   "valor": 56.99999999999999,
+   "fecha": "2026-12-10",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Spread High Yield (OAS)",
-   "valor": 3.6,
-   "fecha": "2026-12-08",
+   "valor": 3.65,
+   "fecha": "2026-12-09",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread Investment Grade (OAS)",
    "valor": 0.95,
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Spread CCC y menores (OAS)",
-   "valor": 13.59,
-   "fecha": "2026-12-08",
+   "valor": 13.69,
+   "fecha": "2026-12-09",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "VIX",
-   "valor": 21.83,
-   "fecha": "2026-12-08",
+   "valor": 20.73,
+   "fecha": "2026-12-09",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "MOVE",
-   "valor": 88.73999786376953,
-   "fecha": "2026-12-09",
+   "valor": 86.0886001586914,
+   "fecha": "2026-12-10",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "VIXEQ (vol. de acciones individuales)",
-   "valor": 45.71,
-   "fecha": "2026-12-09",
+   "valor": 46.49,
+   "fecha": "2026-12-10",
    "estado": "estres",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 9.158399062745538,
-   "fecha": "2026-12-09",
+   "valor": 8.212948549544707,
+   "fecha": "2026-12-10",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -11.129957928786594,
-   "fecha": "2026-12-09",
+   "valor": -11.223226896663864,
+   "fecha": "2026-12-10",
    "estado": "atencion",
    "error": null
   }
