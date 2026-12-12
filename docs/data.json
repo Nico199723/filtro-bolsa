@@ -1,115 +1,115 @@
 {
- "actualizado": "11/12/2026 08:40",
+ "actualizado": "12/12/2026 01:48",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
-   "valor": 1.000000000000023,
-   "fecha": "2026-12-09",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "EFFR - IORB",
-   "valor": -0.9999999999999787,
-   "fecha": "2026-12-09",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Reservas bancarias",
-   "valor": 2.992295,
-   "fecha": "2026-12-09",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "TGA (cuenta del Tesoro)",
-   "valor": 823.025,
-   "fecha": "2026-12-09",
+   "valor": 805.541,
+   "fecha": "2026-12-10",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "ON RRP (reverse repo)",
-   "valor": 2.645,
-   "fecha": "2026-12-10",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Uso del Standing Repo Facility",
-   "valor": 0.002,
-   "fecha": "2026-12-10",
-   "estado": "normal",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Spread 10Y - 2Y",
-   "valor": 15.0,
-   "fecha": "2026-12-10",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Spread 10Y - 3M",
-   "valor": 56.99999999999999,
-   "fecha": "2026-12-10",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Spread High Yield (OAS)",
-   "valor": 3.65,
-   "fecha": "2026-12-09",
-   "estado": "normal",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Spread Investment Grade (OAS)",
-   "valor": 0.95,
-   "fecha": "2026-12-09",
-   "estado": "normal",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "Spread CCC y menores (OAS)",
-   "valor": 13.69,
-   "fecha": "2026-12-09",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "VIX",
-   "valor": 20.73,
-   "fecha": "2026-12-09",
-   "estado": "atencion",
-   "error": null
+   "valor": null,
+   "fecha": null,
+   "estado": "sin_dato",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "nombre": "MOVE",
-   "valor": 86.08999633789062,
-   "fecha": "2026-12-10",
+   "valor": 87.59380340576172,
+   "fecha": "2026-12-11",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "VIXEQ (vol. de acciones individuales)",
-   "valor": 46.49,
-   "fecha": "2026-12-10",
-   "estado": "estres",
+   "valor": 44.59,
+   "fecha": "2026-12-11",
+   "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 8.212939590480484,
-   "fecha": "2026-12-10",
+   "valor": 7.118824842398319,
+   "fecha": "2026-12-11",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -11.22318980040462,
-   "fecha": "2026-12-10",
+   "valor": -11.40000473322431,
+   "fecha": "2026-12-11",
    "estado": "atencion",
    "error": null
   }
