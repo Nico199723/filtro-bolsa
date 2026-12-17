@@ -1,5 +1,5 @@
 {
- "actualizado": "16/12/2026 23:39",
+ "actualizado": "17/12/2026 14:27",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -87,8 +87,8 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 86.56230163574219,
-   "fecha": "2026-12-16",
+   "valor": 86.6404037475586,
+   "fecha": "2026-12-17",
    "estado": "normal",
    "error": null
   },
@@ -101,15 +101,15 @@
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 6.754499043408635,
-   "fecha": "2026-12-16",
+   "valor": 4.5795646243420585,
+   "fecha": "2026-12-17",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -12.936865149104593,
-   "fecha": "2026-12-16",
+   "valor": -14.347717271549554,
+   "fecha": "2026-12-17",
    "estado": "atencion",
    "error": null
   }
