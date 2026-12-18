@@ -1,5 +1,5 @@
 {
- "actualizado": "17/12/2026 14:27",
+ "actualizado": "17/12/2026 22:38",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -24,8 +24,8 @@
   },
   {
    "nombre": "TGA (cuenta del Tesoro)",
-   "valor": 935.705,
-   "fecha": "2026-12-15",
+   "valor": 924.399,
+   "fecha": "2026-12-16",
    "estado": "atencion",
    "error": null
   },
@@ -87,7 +87,7 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 86.6404037475586,
+   "valor": 87.841796875,
    "fecha": "2026-12-17",
    "estado": "normal",
    "error": null
@@ -101,15 +101,15 @@
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 4.5795646243420585,
-   "fecha": "2026-12-17",
+   "valor": 6.754507944517907,
+   "fecha": "2026-12-16",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -14.347717271549554,
-   "fecha": "2026-12-17",
+   "valor": -12.93687543555766,
+   "fecha": "2026-12-16",
    "estado": "atencion",
    "error": null
   }

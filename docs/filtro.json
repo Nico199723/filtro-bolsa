@@ -1,150 +1,150 @@
 {
- "actualizado": "17/12/2026 14:27",
+ "actualizado": "17/12/2026 22:38",
  "semaforo": "bad",
  "motivo": [
   "SPY, QQQ por debajo de su SMA 50"
  ],
- "vix": 20.8700008392334,
+ "vix": 20.3799991607666,
  "errores": [],
  "tickers": {
   "SPY": [
    {
     "n": "Precio vs SMA 10",
-    "v": "715.13 vs 710.44 (+0.7%)",
-    "st": "ok"
+    "v": "696.15 vs 712.85 (-2.3%)",
+    "st": "warn"
    },
    {
     "n": "Precio vs SMA 20",
-    "v": "715.13 vs 717.31 (-0.3%)",
+    "v": "696.15 vs 718.06 (-3.1%)",
     "st": "warn"
    },
    {
     "n": "Precio vs SMA 50",
-    "v": "715.13 vs 742.85 (-3.7%)",
+    "v": "696.15 vs 744.09 (-6.4%)",
     "st": "bad"
    },
    {
     "n": "Precio vs SMA 200",
-    "v": "715.13 vs 735.63 (-2.8%)",
+    "v": "696.15 vs 735.48 (-5.3%)",
     "st": "bad"
    },
    {
     "n": "RSI 14 diario",
-    "v": "46.2",
+    "v": "36.1",
     "st": "warn"
    },
    {
     "n": "MACD 12/26/9 diario",
-    "v": "MACD -11.27 · señal -10.18 · hist -1.08",
+    "v": "MACD -12.53 · señal -9.91 · hist -2.62",
     "st": "bad"
    },
    {
     "n": "RSI 21 semanal",
-    "v": "47.3",
+    "v": "43.9",
     "st": "warn"
    },
    {
     "n": "MACD 6/13/5 semanal",
-    "v": "MACD -12.16 · señal -10.13 · hist -2.03",
+    "v": "MACD -14.87 · señal -11.04 · hist -3.84",
     "st": "bad"
    },
    {
     "n": "RSI 21 mensual",
-    "v": "60.9",
+    "v": "58.0",
     "st": "ok"
    }
   ],
   "QQQ": [
    {
     "n": "Precio vs SMA 10",
-    "v": "662.77 vs 643.52 (+3.0%)",
-    "st": "ok"
+    "v": "638.94 vs 644.46 (-0.9%)",
+    "st": "warn"
    },
    {
     "n": "Precio vs SMA 20",
-    "v": "662.77 vs 646.47 (+2.5%)",
-    "st": "ok"
+    "v": "638.94 vs 646.30 (-1.1%)",
+    "st": "warn"
    },
    {
     "n": "Precio vs SMA 50",
-    "v": "662.77 vs 679.43 (-2.5%)",
+    "v": "638.94 vs 681.33 (-6.2%)",
     "st": "bad"
    },
    {
     "n": "Precio vs SMA 200",
-    "v": "662.77 vs 686.77 (-3.5%)",
+    "v": "638.94 vs 686.51 (-6.9%)",
     "st": "bad"
    },
    {
     "n": "RSI 14 diario",
-    "v": "52.0",
-    "st": "ok"
+    "v": "44.1",
+    "st": "warn"
    },
    {
     "n": "MACD 12/26/9 diario",
-    "v": "MACD -9.40 · señal -11.30 · hist +1.90",
-    "st": "ok"
+    "v": "MACD -11.82 · señal -11.77 · hist -0.05",
+    "st": "bad"
    },
    {
     "n": "RSI 21 semanal",
-    "v": "48.5",
+    "v": "45.1",
     "st": "warn"
    },
    {
     "n": "MACD 6/13/5 semanal",
-    "v": "MACD -15.56 · señal -16.49 · hist +0.93",
-    "st": "ok"
+    "v": "MACD -18.97 · señal -17.63 · hist -1.34",
+    "st": "bad"
    },
    {
     "n": "RSI 21 mensual",
-    "v": "59.1",
+    "v": "56.6",
     "st": "ok"
    }
   ],
   "NVDA": [
    {
     "n": "Precio vs SMA 10",
-    "v": "135.47 vs 128.71 (+5.3%)",
-    "st": "ok"
+    "v": "123.28 vs 130.22 (-5.3%)",
+    "st": "warn"
    },
    {
     "n": "Precio vs SMA 20",
-    "v": "135.47 vs 139.51 (-2.9%)",
+    "v": "123.28 vs 140.29 (-12.1%)",
     "st": "warn"
    },
    {
     "n": "Precio vs SMA 50",
-    "v": "135.47 vs 175.88 (-23.0%)",
+    "v": "123.28 vs 177.92 (-30.7%)",
     "st": "bad"
    },
    {
     "n": "Precio vs SMA 200",
-    "v": "135.47 vs 199.13 (-32.0%)",
+    "v": "123.28 vs 199.37 (-38.2%)",
     "st": "bad"
    },
    {
     "n": "RSI 14 diario",
-    "v": "42.4",
+    "v": "33.0",
     "st": "warn"
    },
    {
     "n": "MACD 12/26/9 diario",
-    "v": "MACD -13.91 · señal -14.87 · hist +0.96",
-    "st": "ok"
+    "v": "MACD -15.28 · señal -15.11 · hist -0.17",
+    "st": "bad"
    },
    {
     "n": "RSI 21 semanal",
-    "v": "37.9",
+    "v": "35.0",
     "st": "warn"
    },
    {
     "n": "MACD 6/13/5 semanal",
-    "v": "MACD -21.55 · señal -19.07 · hist -2.48",
+    "v": "MACD -23.29 · señal -19.65 · hist -3.64",
     "st": "bad"
    },
    {
     "n": "RSI 21 mensual",
-    "v": "48.2",
+    "v": "46.1",
     "st": "warn"
    }
   ]
