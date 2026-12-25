@@ -1,31 +1,31 @@
 {
- "actualizado": "24/12/2026 15:05",
+ "actualizado": "24/12/2026 23:42",
  "semaforo": "ok",
  "motivo": [
   "Todos los chequeos del filtro están en verde."
  ],
- "vix": 14.979999542236328,
+ "vix": 14.819999694824219,
  "errores": [],
  "tickers": {
   "SPY": [
    {
     "n": "Precio vs SMA 10",
-    "v": "740.21 vs 716.88 (+3.3%)",
+    "v": "740.23 vs 716.88 (+3.3%)",
     "st": "ok"
    },
    {
     "n": "Precio vs SMA 20",
-    "v": "740.21 vs 722.45 (+2.5%)",
+    "v": "740.23 vs 722.45 (+2.5%)",
     "st": "ok"
    },
    {
     "n": "Precio vs SMA 50",
-    "v": "740.21 vs 738.61 (+0.2%)",
+    "v": "740.23 vs 738.61 (+0.2%)",
     "st": "ok"
    },
    {
     "n": "Precio vs SMA 200",
-    "v": "740.21 vs 737.04 (+0.4%)",
+    "v": "740.23 vs 737.04 (+0.4%)",
     "st": "ok"
    },
    {
