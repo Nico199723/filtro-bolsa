@@ -1,5 +1,5 @@
 {
- "actualizado": "30/12/2026 15:52",
+ "actualizado": "30/12/2026 23:54",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -24,8 +24,8 @@
   },
   {
    "nombre": "TGA (cuenta del Tesoro)",
-   "valor": 947.561,
-   "fecha": "2026-12-28",
+   "valor": 913.945,
+   "fecha": "2026-12-29",
    "estado": "atencion",
    "error": null
   },
@@ -87,28 +87,28 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 89.15249633789062,
+   "valor": 88.64189910888672,
    "fecha": "2026-12-30",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "VIXEQ (vol. de acciones individuales)",
-   "valor": 39.51,
-   "fecha": "2026-12-29",
+   "valor": 41.15,
+   "fecha": "2026-12-30",
    "estado": "atencion",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 5.9459280057574615,
+   "valor": 5.8535243394476355,
    "fecha": "2026-12-30",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -15.66499023921768,
+   "valor": -15.78118239701205,
    "fecha": "2026-12-30",
    "estado": "estres",
    "error": null
