@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01/2027 00:00",
+ "actualizado": "01/01/2027 16:14",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -87,7 +87,7 @@
   },
   {
    "nombre": "MOVE",
-   "valor": 100.29389953613281,
+   "valor": 100.29000091552734,
    "fecha": "2026-12-31",
    "estado": "atencion",
    "error": null
