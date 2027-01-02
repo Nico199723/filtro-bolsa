@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01/2027 16:14",
+ "actualizado": "01/01/2027 23:48",
  "indicadores": [
   {
    "nombre": "SOFR - IORB",
@@ -101,14 +101,14 @@
   },
   {
    "nombre": "Equal weight - cap-weight, 12 meses",
-   "valor": 5.854307771418643,
+   "valor": 5.854316923812486,
    "fecha": "2026-12-31",
    "estado": "normal",
    "error": null
   },
   {
    "nombre": "Equal weight - cap-weight, 3 años",
-   "valor": -15.7999301009911,
+   "valor": -15.799894719787776,
    "fecha": "2026-12-31",
    "estado": "estres",
    "error": null
